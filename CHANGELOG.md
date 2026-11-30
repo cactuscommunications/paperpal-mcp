@@ -9,3 +9,4 @@
 - Set the public MCP documentation URL, use the supplied square Paperpal logo, and clarify reviewer notes and image references for directory validation.
 - Align the privacy listing URL and README with Paperpal's public data-security page.
 - Point the documentation, support, and privacy listing fields at the Paperpal MCP guide, Help Center home, and Paperpal Privacy Policy, and remove the clone-and-run example from the README.
+- Point the terms-of-service listing field and README link at Paperpal's Terms of Use, and add `education` and `research` keywords.
