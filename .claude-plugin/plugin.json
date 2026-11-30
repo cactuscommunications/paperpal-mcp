@@ -17,11 +17,13 @@
     "grammar",
     "plagiarism",
     "reference-checks",
-    "journal-fit"
+    "journal-fit",
+    "education",
+    "research"
   ],
   "icon": "./assets/paperpal.png",
   "documentationUrl": "https://paperpal.com/academy/guides/paperpal-mcp",
   "supportUrl": "https://support.paperpal.com/support/home",
   "privacyPolicyUrl": "https://paperpal.com/privacy-policy",
-  "termsOfServiceUrl": "https://cactusglobal.com/terms-of-use/"
+  "termsOfServiceUrl": "https://paperpal.com/terms-of-use"
 }
