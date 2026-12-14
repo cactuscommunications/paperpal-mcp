@@ -11,7 +11,7 @@ Check an academic manuscript with Paperpal from your AI assistant, review the fi
 | Grammar | Open a DOCX manuscript in the Paperpal editor for language editing. Grammar is unavailable for PDFs. |
 | Plagiarism | Run a similarity check and open the returned report. Similarity is a signal for review, not proof of misconduct. |
 | Reference Checks | Review the reference findings returned by Paperpal. |
-| Journal Fit | Review Paperpal's submission-readiness findings. These are not an acceptance prediction. |
+| Journal Fit | Review the desk checks against journal submission requirements and, on Paperpal Pro, an AI peer review scored out of 100 with a detailed report. Neither is an acceptance prediction. |
 
 Upload a DOCX or PDF of up to 25 MB through the Paperpal card, choose the checks, and confirm before they start. Checks can use your Paperpal plan's balance or entitlements. The card shows progress and results; follow-up questions use the same check run.
 
