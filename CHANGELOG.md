@@ -11,3 +11,4 @@
 - Point the documentation, support, and privacy listing fields at the Paperpal MCP guide, Help Center home, and Paperpal Privacy Policy, and remove the clone-and-run example from the README.
 - Point the terms-of-service listing field and README link at Paperpal's Terms of Use, and add `education` and `research` keywords.
 - Identify the author by Cactus Communications' own site instead of a Paperpal address.
+- Describe Journal Fit as desk checks on every plan plus an AI peer review on Paperpal Pro, with its own word balance.

@@ -1,6 +1,6 @@
 ---
 name: paperpal-product-knowledge
-description: "Consult this skill before answering Paperpal product questions or deciding whether a request is supported by the Paperpal MCP. Use for Paperpal feature scope, supported checks, plans, word packs, usage costs, result interpretation, or any Paperpal-context follow-up. The MCP supports only Grammar, Plagiarism, Reference Checks, and Journal Fit. Route AI Detection, AI Review, citation finding, trimming, paraphrasing, translation, rewriting, Chat with PDF, Agents, Library, and Literature Search according to this skill. Also trigger mid-thread when a Paperpal document/check context already exists, even if Paperpal is not named again. Verify product facts here rather than relying on memory."
+description: "Consult this skill before answering Paperpal product questions or deciding whether a request is supported by the Paperpal MCP. Use for Paperpal feature scope, supported checks, plans, word packs, usage costs, result interpretation, or any Paperpal-context follow-up. The MCP supports only Grammar, Plagiarism, Reference Checks, and Journal Fit (which includes an AI peer review on Pro). Route AI Detection, AI Review, citation finding, trimming, paraphrasing, translation, rewriting, Chat with PDF, Agents, Library, and Literature Search according to this skill. Also trigger mid-thread when a Paperpal document/check context already exists, even if Paperpal is not named again. Verify product facts here rather than relying on memory."
 ---
 
 # Paperpal Product Knowledge
@@ -47,6 +47,13 @@ This section is authoritative and does not require a lookup. Everything else doe
 
 **Supported in the MCP:** Grammar, Plagiarism, Reference Checks, Journal Fit.
 
+Journal Fit has two parts. Every plan gets the desk checks: the manuscript checked
+against journal submission requirements, with a result of critical issues, warning, or
+pass. Paperpal Pro also gets an AI peer review in the same run, scored out of 100, with
+a detailed peer review report. Both detailed reports open from the Journal Fit result's
+View Report link. A request for an AI peer review of a manuscript is a Journal Fit
+request.
+
 **Not supported in the MCP, available on Paperpal web:**
 
 - AI Detection
@@ -79,7 +86,8 @@ there, and sending a user to look for it costs their time and Paperpal's credibi
 | Tracked changes download | No | Yes | Yes |
 | Reference Checks |No|10,000 words/month|30,000 words/month|
 | Plagiarism |7000-word preview|10,000 words/month|30,000 words/month|
-| Journal Fit | Lite report | Lite report | Full report |
+| Journal Fit | Desk checks | Desk checks | Desk checks + AI peer review |
+| AI peer review (in Journal Fit) | No | No | 30,000 words/month |
 
 Rules for answering plan questions:
 
@@ -104,6 +112,10 @@ worth being precise. Note that balance users differs based on the pack the user 
 | Reference Checks |Yes|Yes|
 | Journal Fit |Yes|No|
 
+On Pro, Journal Fit's AI peer review draws from its own AI peer review word balance,
+separate from the other checks' balances. If that balance runs out, the desk checks
+still run; only the AI peer review is skipped.
+
 Always tell the user before a re-run that consumes balance. Never retry a failed or
 empty check silently.
 
@@ -120,7 +132,10 @@ Product facts that shape how you report a result, not just how you answer a ques
   or Essential) changes how much is returned, so the same text gives different results
   across accounts. Name the mode when reporting.
 - **Journal Fit is a recommendation, not an acceptance prediction.** Never estimate a
-  user's odds of acceptance.
+  user's odds of acceptance. The AI peer review score (out of 100) is not an acceptance
+  probability either; report it as the review's score and point to the detailed report.
+- **Journal Fit does not recommend or rank journals.** It checks the manuscript against
+  submission requirements and, on Pro, peer reviews it.
 
   ## Complete Paperpal list of features
 
@@ -172,7 +187,7 @@ Also includes **AI Disclosure** — generates AI-use disclosure statements in jo
 - **AI Review** — also available inside Agents as document critique.
 - **Plagiarism Check** — runs against published content.
 - **AI Detection** — flags AI-generated text.
-- **Journal Fit** *(formerly Journal Submission Checks — recognize the old name if users still use it)* — 30+ checks covering language, grammar, manuscript structure (IMRAD), structured abstract, inclusive language, disclosure sections, figures and tables, metadata (author names, corresponding/contributing authors), references (age, no citations in abstract, count, excessive self-citations), and more.
+- **Journal Fit** *(formerly Journal Submission Checks — recognize the old name if users still use it)* — 30+ checks covering language, grammar, manuscript structure (IMRAD), structured abstract, inclusive language, disclosure sections, figures and tables, metadata (author names, corresponding/contributing authors), references (age, no citations in abstract, count, excessive self-citations), and more. These are the desk checks, on every plan. On Pro, Journal Fit also runs an AI peer review of the manuscript: a score out of 100 and a detailed peer review report.
 - **Reference Checks** - This reference quality suite scans your uploaded papers and helps improve academic credibility by detecting retracted studies, broken or invalid citations, poor-quality journals, and missing reference matches. It also checks whether citations genuinely support claims, monitors excessive self-citation, and flags citations used in abstracts where they may be discouraged. Additionally, it reviews citation density and identifies outdated references to ensure research remains balanced, current, and well-supported.
 
 ### Chat PDF
